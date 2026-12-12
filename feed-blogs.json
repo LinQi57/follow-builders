@@ -1,11 +1,8 @@
 {
-  "generatedAt": "2026-12-11T23:43:11.823Z",
+  "generatedAt": "2026-12-12T22:26:49.480Z",
   "lookbackHours": 72,
   "blogs": [],
   "stats": {
     "blogPosts": 0
-  },
-  "errors": [
-    "Blog: Error processing Claude Blog: fetch failed"
-  ]
+  }
 }
