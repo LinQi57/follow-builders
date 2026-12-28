@@ -1,11 +1,8 @@
 {
-  "generatedAt": "2026-12-27T13:36:26.577Z",
+  "generatedAt": "2026-12-28T16:55:56.708Z",
   "lookbackHours": 336,
   "podcasts": [],
   "stats": {
     "podcastEpisodes": 0
-  },
-  "errors": [
-    "Podcast: Transcript error for \"Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}"
-  ]
+  }
 }
